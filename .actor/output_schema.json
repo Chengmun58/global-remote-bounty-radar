@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema of Global Remote USD Jobs & Open-Source Bounty Aggregator",
+  "description": "Deduplicated remote job listings and verified open-source cash bounties with parsed USD salaries saved to the default dataset.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Remote Jobs & Bounties",
+      "description": "Dataset items containing normalized remote jobs and verified open bounties.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
