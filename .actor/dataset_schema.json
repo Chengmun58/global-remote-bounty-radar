@@ -1,0 +1,44 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "source": { "type": "string", "title": "Source" },
+      "kind": { "type": "string", "title": "Type" },
+      "title": { "type": "string", "title": "Title" },
+      "company": { "type": "string", "title": "Company / Org" },
+      "category": { "type": "string", "title": "Category" },
+      "location": { "type": "string", "title": "Location" },
+      "salaryText": { "type": "string", "title": "Compensation" },
+      "salaryMinUsd": { "type": ["number", "null"], "title": "Min USD" },
+      "salaryMaxUsd": { "type": ["number", "null"], "title": "Max USD" },
+      "tags": { "type": "array", "title": "Tags" },
+      "publishedAt": { "type": "string", "title": "Published" },
+      "url": { "type": "string", "title": "Apply URL" },
+      "scrapedAtUtc": { "type": "string", "title": "Scraped At (UTC)" }
+    },
+    "required": ["source", "kind", "title", "url", "scrapedAtUtc"]
+  },
+  "views": {
+    "overview": {
+      "title": "Remote Jobs & Bounties Overview",
+      "transformation": {
+        "fields": ["source", "kind", "title", "company", "salaryText", "location", "publishedAt", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Source", "format": "text" },
+          "kind": { "label": "Type", "format": "text" },
+          "title": { "label": "Role / Bounty", "format": "text" },
+          "company": { "label": "Organization", "format": "text" },
+          "salaryText": { "label": "Pay", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "publishedAt": { "label": "Date", "format": "text" },
+          "url": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

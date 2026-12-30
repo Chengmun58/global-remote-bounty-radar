@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "global-remote-bounty-radar",
+  "title": "Global Remote USD Jobs & Open-Source Bounty Aggregator",
+  "description": "Aggregate and normalize fresh global remote jobs and paid open-source bounties across Remotive, RemoteOK, Arbeitnow, and Opire with parsed USD salary bands, keyword filters, and deduplication. Zero proxy cost, n8n/Make/MCP ready.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

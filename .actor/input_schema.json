@@ -1,0 +1,49 @@
+{
+  "title": "Global Remote Jobs & Bounty Aggregator Input",
+  "description": "Filter global remote jobs and paid open-source bounties by keywords, sources, and minimum USD salary.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Keywords Filter (Optional)",
+      "type": "array",
+      "description": "Keep listings matching ANY of these case-insensitive keywords in title, tags, or category. Leave empty to fetch all latest listings.",
+      "default": [],
+      "prefill": [],
+      "editor": "stringList"
+    },
+    "sources": {
+      "title": "Data Sources",
+      "type": "array",
+      "description": "Select which public job and bounty feeds to aggregate.",
+      "default": ["remotive", "remoteok", "arbeitnow", "opire"],
+      "prefill": ["remotive", "remoteok", "arbeitnow", "opire"],
+      "editor": "stringList"
+    },
+    "onlyWithSalary": {
+      "title": "Only Listings With Explicit Salary / Bounty",
+      "type": "boolean",
+      "description": "When enabled, excludes remote job listings without a disclosed salary or bounty reward.",
+      "default": false,
+      "prefill": false
+    },
+    "minSalaryUsd": {
+      "title": "Minimum Annual Salary Filter (USD, Jobs Only)",
+      "type": "integer",
+      "description": "Filter out job listings whose parsed maximum annual USD salary is below this threshold (0 disables).",
+      "default": 0,
+      "prefill": 0,
+      "minimum": 0,
+      "maximum": 500000
+    },
+    "maxResults": {
+      "title": "Maximum Results",
+      "type": "integer",
+      "description": "Maximum number of deduplicated listings returned in the dataset.",
+      "default": 50,
+      "prefill": 50,
+      "minimum": 1,
+      "maximum": 300
+    }
+  }
+}
