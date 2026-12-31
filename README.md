@@ -1,4 +1,6 @@
-# Global Remote USD Jobs & Open-Source Bounty Aggregator
+# Remote Jobs & Open-Source Bounty Scraper (USD Salaries)
+
+<p align="left"><img src="https://chengmun58.github.io/pulselab-studio-portfolio/icons/remote-bounty.png" alt="Remote Jobs & Open-Source Bounty Scraper (USD Salaries)" width="72" height="72" style="border-radius:14px;" /></p>
 
 Aggregate, deduplicate, and normalize **fresh global remote jobs** and **verified open-source cash bounties** across 4 public platforms in ~4 seconds — with **parsed USD salary bands**, keyword filtering, and zero proxy cost.
 
@@ -54,5 +56,5 @@ for job in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 ## Pricing & FAQ
-- **Pay-Per-Event:** `$0.005` per run start + `$0.002` per deduplicated listing (`$2` per 1,000 jobs/bounties). Zero proxy fees.
+- **Zero Start Fee (Pay-Per-Result):** `$0.00` start fee + `$0.0015` per deduplicated job or verified open-source bounty (`$1.50` per 1,000 listings). Built-in `$2` default max-charge safety cap and zero proxy fees.
 - **Popular Use Cases:** Niche remote job boards, recruiter lead pipelines, Telegram/Discord daily job alerts via n8n/Make, and AI career agents via Apify MCP.
